@@ -2,7 +2,7 @@ import sys
 
 from PyQt6.QtWidgets import QMainWindow, QApplication
 
-from WarehouseSystem.registration import WelcomeWindow, LoginWindow, RegisterWindow
+from registration import WelcomeWindow, LoginWindow, RegisterWindow
 
 from PyQt6 import uic
 
